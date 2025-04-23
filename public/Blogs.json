@@ -1,0 +1,27 @@
+[
+    {
+        "question": "What is useState and how does it work in React?",
+        "answer": "useState is a React Hook that allows functional components to manage state. It provides a way to declare state variables and update them, triggering re-renders of the component when the state changes. ",
+        "date": "Added at 2020-1-10"
+    },
+    {
+        "question": "What is the purpose of useEffect in React?",
+        "answer": "The useEffect Hook in React is used to manage side effects in functional components. Side effects are operations that interact with the outside world, such as fetching data from an API, updating the DOM directly, or setting up timers. It essentially serves the same purpose as lifecycle methods in class components like componentDidMount, componentDidUpdate, and componentWillUnmount.",
+        "date":"Added at 2021-2-20"
+    },
+    {
+        "question":"What is a custom hook in React and when should you use one?",
+        "answer": "A custom hook in React is a JavaScript function, whose name starts with use, that can call other hooks. It is designed to encapsulate reusable logic that can be shared across multiple components. Custom hooks facilitate code reusability, improve code organization, and make components cleaner by extracting complex logic. ",
+        "date":"Added at 2022-6-15"
+    },
+    {
+        "question":"Difference between controlled and uncontrolled components? Which one is better?",
+        "answer": "Controlled components offer more control and predictability, especially for validation and complex interactions, but might involve slightly more code",
+        "date":"Added at 2023-10-11"
+    },
+    {
+        "question":"Tell us something about useFormStatus() (explore and explain)",
+        "answer": "useFromStatus() is a React hook that helps you track the status of a form submission — like whether the form is currently being submitted. It’s commonly used in Next.js App Router when working with Server Actions inside a form.",
+        "date":"Added at 2024-12-30"
+    }
+]

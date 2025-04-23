@@ -14,10 +14,10 @@ const Footer = () => {
                 <h1 className='text-3xl'>DocTalk</h1>
             </div>
              <div className='flex gap-5 text-xl justify-center mb-5 pb-5 border-b-1 border-dashed border-gray-400 w-2/3 mx-auto'>
-             <NavLink>Home</NavLink>
-             <NavLink>My-Bookings</NavLink>
-             <NavLink>Blogs</NavLink>
-             <NavLink>Contact Us</NavLink>
+             <NavLink to='/'>Home</NavLink>
+             <NavLink to='/booking'>My-Bookings</NavLink>
+             <NavLink to='blog'>Blogs</NavLink>
+             <NavLink to='contact'>Contact Us</NavLink>
              </div>
              <div className='flex gap-5 justify-center'>
                 <a href="https://www.facebook.com/toufique.islam.525678"

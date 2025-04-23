@@ -1,0 +1,149 @@
+
+     [
+      {
+        "id": 1,
+        "name": "Dr. Priya Sharma",
+        "image": "https://as1.ftcdn.net/v2/jpg/03/13/77/82/1000_F_313778250_Y0o5can6MA490Nt7G6p03Zfu5fKmWCIv.jpg",
+        "education": "MBBS, MD (Internal Medicine)",
+        "speciality": "Cardiologist",
+        "experience": "15 years",
+        "registrationNumber": "DMC/12345",
+        "detailsRoute": "/doctors/doc001",
+        "consultationFree:":"Taka:100",
+        "workAt": "Bangabandhu Sheikh Mujib Medical University (BSMMU),Dhaka"
+
+      },
+      {
+        "id": 2,
+        "name": "Dr. Amit Verma",
+        "image": "https://as2.ftcdn.net/v2/jpg/02/60/04/09/1000_F_260040900_oO6YW1sHTnKxby4GcjCvtypUCWjnQRg5.jpg",
+        "education": "MBBS, MS (Orthopaedics)",
+        "speciality": "Orthopaedic Surgeon",
+        "experience": "12 years",
+        "registrationNumber": "MMC/67890",
+        "detailsRoute": "/doctors/doc002",
+        "consultationFee:": "Taka:200",
+        "workAt": "Dhaka Medical College Hospital,Dhaka"
+      },
+      {
+        "id": 3,
+        "name": "Dr. Nisha Mehta",
+        "image": "https://as1.ftcdn.net/v2/jpg/00/79/71/30/1000_F_79713072_dWCAZt6wPNFG5PqooCxAGsl4Mza7UfVy.jpg",
+        "education": "MBBS, DGO",
+        "speciality": "Gynecologist",
+        "experience": "10 years",
+        "registrationNumber": "GMC/23456",
+        "detailsRoute": "/doctors/doc003",
+        "consultationFee:": "Taka:300",
+        "workAt": "Chittagong Medical College Hospital,Chittagong"
+      },
+      {
+        "id": 4,
+        "name": "Dr. Rajat Khanna",
+        "image": "https://as2.ftcdn.net/v2/jpg/01/37/44/03/1000_F_137440378_5mMBNu4Xyxaj25zD8Ag8NQWsOkYKDeq8.jpg",
+        "education": "MBBS, MD (Pediatrics)",
+        "speciality": "Pediatrician",
+        "experience": "8 years",
+        "registrationNumber": "PMC/78901",
+        "detailsRoute": "/doctors/doc004",
+        "consultationFee:": "Taka:400",
+        "workAt": "Rajshahi Medical College Hospital,Rajshahi"
+      },
+      {
+        "id": 5,
+        "name": "Dr. Sneha Iyer",
+        "image": "https://as2.ftcdn.net/v2/jpg/02/20/30/45/1000_F_220304581_3BRbk3UhoYrcVlt72fdBcVRHBtHAKuvD.jpg",
+        "education": "MBBS, MD (Dermatology)",
+        "speciality": "Dermatologist",
+        "experience": "6 years",
+        "registrationNumber": "TMC/34567",
+        "detailsRoute": "/doctors/doc005",
+        "consultationFee:": "Taka:500",
+        "workAt": "Mymensingh Medical College Hospital,Mymensingh"
+      },
+      {
+        "id": 6,
+        "name": "Dr. Arvind Rao",
+        "image": "https://as2.ftcdn.net/v2/jpg/02/65/13/75/1000_F_265137512_Oh1Bwar4BE4N6nnsvgkIse8SMkYHSn1h.jpg",
+        "education": "MBBS, DM (Neurology)",
+        "speciality": "Neurologist",
+        "experience": "14 years",
+        "registrationNumber": "KMC/45678",
+        "detailsRoute": "/doctors/doc006",
+        "consultationFee:": "Taka:100",
+        "workAt": "Sylhet Osmani Medical College Hospital,Sylhet"
+      },
+      {
+        "id": 7,
+        "name": "Dr. Meera Sinha",
+        "image": "https://as1.ftcdn.net/v2/jpg/02/20/77/12/1000_F_220771271_0PyskoXqx3qFtWUFgKpFVv3PD6xFBcW1.jpg",
+        "education": "MBBS, MS (ENT)",
+        "speciality": "ENT Specialist",
+        "experience": "9 years",
+        "registrationNumber": "RMC/56789",
+        "detailsRoute": "/doctors/doc007",
+        "consultationFee:": "Taka:200",
+        "workAt": "Barisal Sher-E-Bangla Medical College Hospital,Barisal"
+      },
+      {
+        "id": 8,
+        "name": "Dr. Karan Patel",
+        "image": "https://as2.ftcdn.net/v2/jpg/03/05/41/27/1000_F_305412791_XRNiWaFCREjLLpSQfj0e736foBoYXXYv.jpg",
+        "education": "MBBS, MD (Psychiatry)",
+        "speciality": "Psychiatrist",
+        "experience": "11 years",
+        "registrationNumber": "APMC/67891",
+        "detailsRoute": "/doctors/doc008",
+        "consultationFee:": "Taka:300",
+        "workAt": "Khulna Medical College Hospital,Khulna"
+      },
+      {
+        "id": 9,
+        "name": "Dr. Alisha Khan",
+        "image": "https://as2.ftcdn.net/v2/jpg/03/20/74/45/1000_F_320744517_TaGkT7aRlqqWdfGUuzRKDABtFEoN5CiO.jpg",
+        "education": "MBBS, DNB (Ophthalmology)",
+        "speciality": "Ophthalmologist",
+        "experience": "7 years",
+        "registrationNumber": "UPMC/78912",
+        "detailsRoute": "/doctors/doc009",
+        "consultationFee:": "Taka:400",
+        "workAt": "Rangpur Medical College Hospital,Rangpur"
+      },
+      {
+        "id": 10,
+        "name": "Dr. Vikas Malhotra",
+        "image": "https://as1.ftcdn.net/v2/jpg/03/15/23/00/1000_F_315230089_EaqZDrKcN8BkxjPMOzG1Io6Evx9ajzzn.jpg",
+        "education": "MBBS, MCh (Plastic Surgery)",
+        "speciality": "Plastic Surgeon",
+        "experience": "13 years",
+        "registrationNumber": "WBMC/89123",
+        "detailsRoute": "/doctors/doc010",
+        "consultationFee:": "Taka:500",
+        "workAt": "TMSS Medical College & Rafatullah Community Hospital,Bogura"
+      },
+      {
+        "id": 11,
+        "name": "Dr. Rina Desai",
+        "image": "https://as2.ftcdn.net/v2/jpg/02/96/75/21/1000_F_296752181_hHIEIEMQ3pIHwXCrsFTFwmcE1mfE7EIf.jpg",
+        "education": "MBBS, MD (Radiology)",
+        "speciality": "Radiologist",
+        "experience": "5 years",
+        "registrationNumber": "BMC/91234",
+        "detailsRoute": "/doctors/doc011",
+        "consultationFee:": "Taka:100",
+        "workAt": "Cumilla Medical College Hospital, Cumilla"
+      },
+      {
+        "id": 12,
+        "name": "Dr. Sanjay Kapoor",
+        "image": "https://as1.ftcdn.net/v2/jpg/01/94/52/52/1000_F_194525205_HzyzPGx0tM7AKM4GnThXRHcanV4YRrgZ.jpg",
+        "education": "MBBS, MS (General Surgery)",
+        "speciality": "General Surgeon",
+        "experience": "16 years",
+        "registrationNumber": "HMC/10123",
+        "detailsRoute": "/doctors/doc012",
+        "consultationFee:": "Taka:100",
+        "workAt": "Cox’s Bazar Medical College Hospital,Cox's Bazar"
+      }
+    ]
+  

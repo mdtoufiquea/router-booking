@@ -8,11 +8,44 @@ import {
   RouterProvider,
 } from "react-router";
 import Root from './Components/Root/Root.jsx';
+import Home from './Components/Home/Home.jsx';
+import DoctorDetails from './Components/DoctorDetails/DoctorDetails.jsx';
+import Blogs from './Components/Blogs/Blogs.jsx';
+import Contact from './Components/Contact/Contact.jsx';
+import Booking from './Components/Booking/Booking.jsx';
 
 const router = createBrowserRouter([
   {
     path: "/",
-    Component: Root
+    Component: Root,
+    children: [
+      {
+        index:true,
+        path: '/',
+        loader: () => fetch('/Doctors.json').then(res => res.json()),
+        Component: Home
+      },
+      {
+        path: '/details/:id',
+        loader: () => fetch('/Doctors.json').then(res => res.json()),
+        Component: DoctorDetails
+      },
+      {
+        path: '/blog',
+        loader: () => fetch('Blogs.json'),
+        Component: Blogs
+      },
+      {
+        path: '/contact',
+        Component: Contact
+      },
+      {
+        path: '/booking',
+        loader: () => fetch('/Doctors.json').then(res => res.json()),
+        Component: Booking
+      }
+      
+    ]
   },
   
 ]);

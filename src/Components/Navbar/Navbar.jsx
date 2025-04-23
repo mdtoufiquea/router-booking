@@ -6,10 +6,10 @@ import { FcPlus } from "react-icons/fc";
 const Navbar = () => {
 
     const links = <>
-    <NavLink className="mx-5 my-2">Home</NavLink>
-    <NavLink className="mx-5 my-2">My-Bookings</NavLink>
-    <NavLink className="mx-5 my-2">Blogs</NavLink>
-    <NavLink className="mx-5 my-2">Contact Us</NavLink>
+    <NavLink to='/' className="mx-5 my-2">Home</NavLink>
+    <NavLink to='/booking' className="mx-5 my-2">My-Bookings</NavLink>
+    <NavLink to='/blog' className="mx-5 my-2">Blogs</NavLink>
+    <NavLink to='/contact' className="mx-5 my-2">Contact Us</NavLink>
 
     </>
 
