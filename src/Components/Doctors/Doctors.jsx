@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import Doctor from '../Doctor/Doctor';
 
+
 const Doctors = ({data}) => {
     console.log(data)
 

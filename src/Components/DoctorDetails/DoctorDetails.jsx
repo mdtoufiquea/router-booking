@@ -1,6 +1,8 @@
 import React from 'react';
-import { Link, useLoaderData, useParams } from 'react-router';
+import { Link, useLoaderData, useParams } from 'react-router-dom';
 import { addStore } from '../../Utility/Addto';
+import { ToastContainer, toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
 
 const DoctorDetails = () => {
     const { id } = useParams();
@@ -13,15 +15,20 @@ const DoctorDetails = () => {
 
 
     const handleBooking = (id) => {
-        
-        addStore(id)
+
+        toast.success("Appointment Booked Successfully!");
+
+    addStore(id)
+
 
     }
+   
     return (
         <div>
             <div className='bg-white max-w-10/12 mx-auto rounded-lg p-6 mt-3'>
                 <h1 className='text-3xl font-bold text-center'>Doctor’s Profile Details</h1>
                 <p className='text-gray-500 text-center'>A doctor, also known as a physician, is a licensed healthcare professional who practices medicine to maintain and restore human health. They diagnose, treat, and prevent <br /> illnesses and injuries, often specializing in specific areas of medicine.</p>
+               
             </div>
             <div className='flex gap-10 py-5 bg-white max-w-10/12 mx-auto rounded-lg p-3 my-10'>
             <div>
@@ -54,8 +61,11 @@ const DoctorDetails = () => {
               <button className='text-amber-600 bg-amber-100 px-2 rounded-2xl w-full my-3 '> Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</button>
                <br />
                 <Link to='/booking'>
-                <button onClick={() => handleBooking(id)} className='bg-blue-500 px-2 py-1 w-full text-lg text-white rounded-2xl my-5'>Book Appointment Now</button>
+                <button onClick={() => handleBooking(id)} className='bg-blue-500 px-2 py-1 w-full text-lg text-white rounded-2xl my-5'> Book Appointment Now</button>
+               
                 </Link>
+                <ToastContainer /> 
+
             </div>
            
         </div>

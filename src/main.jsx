@@ -13,17 +13,21 @@ import DoctorDetails from './Components/DoctorDetails/DoctorDetails.jsx';
 import Blogs from './Components/Blogs/Blogs.jsx';
 import Contact from './Components/Contact/Contact.jsx';
 import Booking from './Components/Booking/Booking.jsx';
+import Error from './Components/Error/Error.jsx';
 
 const router = createBrowserRouter([
   {
     path: "/",
     Component: Root,
+    errorElement: <Error></Error>,
+   
     children: [
       {
         index:true,
         path: '/',
         loader: () => fetch('/Doctors.json').then(res => res.json()),
         Component: Home
+        
       },
       {
         path: '/details/:id',
@@ -33,7 +37,7 @@ const router = createBrowserRouter([
       {
         path: '/blog',
         loader: () => fetch('Blogs.json'),
-        Component: Blogs
+        Component: Blogs,
       },
       {
         path: '/contact',

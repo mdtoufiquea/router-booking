@@ -1,6 +1,9 @@
 import React from 'react';
+import { ToastContainer, toast } from 'react-toastify';
 
 const BookList = ({number}) => {
+    const notify = () => toast.success("Cancel Appointment");
+
     return (
         <div className='bg-white rounded-xl my-7 p-3 max-w-10/12 mx-auto'>
            <h1 className='text-xl font-bold'>{number.name}</h1>
@@ -9,7 +12,9 @@ const BookList = ({number}) => {
             <p>Appointment Fee : Taka: 300 +vat </p>
            
            </div>
-           <button className='w-full text-amber-600 border rounded-2xl text-xl font-bold py-0.5 hover:bg-amber-500 hover:text-white'>Cancel Appointment</button>
+           <button onClick={notify} className='w-full text-amber-600 border rounded-2xl text-xl font-bold py-0.5 hover:bg-amber-500 hover:text-white'>Cancel Appointment</button>
+           
+           <ToastContainer />
         </div>
     );
 };

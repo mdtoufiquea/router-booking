@@ -13,7 +13,7 @@ const getstore = () => {
 const addStore = (id) => {
     const storeBookingData = getstore();
     if(storeBookingData.includes(id)){
-        alert('age akbar korsis')
+        alert('Already You added')
     }
     else{
         storeBookingData.push(id);
