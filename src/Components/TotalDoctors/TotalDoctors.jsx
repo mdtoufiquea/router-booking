@@ -12,7 +12,7 @@ const CounterItem = ({ end, suffix, label, image }) => {
       <div ref={ref} className='bg-white p-5 rounded-lg w-full'>
         <img src={image} alt="" />
         <h1 className='text-4xl font-bold my-2'>
-          {inView ? <CountUp end={end} duration={3} suffix={suffix} /> : '0'}
+          {inView ? <CountUp end={end} duration={8} suffix={suffix} /> : '0'}
         </h1>
         <p className='text-gray-500'>{label}</p>
       </div>
