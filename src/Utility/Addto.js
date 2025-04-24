@@ -13,7 +13,7 @@ const getstore = () => {
 const addStore = (id) => {
     const storeBookingData = getstore();
     if(storeBookingData.includes(id)){
-        alert('Already You added')
+        // alert('Already You added')
     }
     else{
         storeBookingData.push(id);

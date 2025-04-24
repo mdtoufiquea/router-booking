@@ -1,6 +1,7 @@
 import React from 'react';
 import { NavLink } from 'react-router';
 import { FcPlus } from "react-icons/fc";
+import './Nav.css'
 
 
 const Navbar = () => {

@@ -2,7 +2,7 @@ import React from 'react';
 import { ToastContainer, toast } from 'react-toastify';
 
 const BookList = ({number}) => {
-    const notify = () => toast.success("Cancel Appointment");
+    const notify = () => toast.warning("Cancel Appointment");
 
     return (
         <div className='bg-white rounded-xl my-7 p-3 max-w-10/12 mx-auto'>

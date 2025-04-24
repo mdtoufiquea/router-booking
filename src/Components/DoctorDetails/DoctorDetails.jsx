@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useLoaderData, useParams } from 'react-router-dom';
-import { addStore } from '../../Utility/Addto';
+import { addStore, getstore } from '../../Utility/Addto';
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 
@@ -16,7 +16,13 @@ const DoctorDetails = () => {
 
     const handleBooking = (id) => {
 
-        toast.success("Appointment Booked Successfully!");
+        const stored = getstore();
+        if (stored.includes(id)) {
+            toast.warning("You have already booked this appointment.");
+        } else {
+            addStore(id);
+            toast.success("Appointment Booked Successfully!");
+        }
 
     addStore(id)
 
